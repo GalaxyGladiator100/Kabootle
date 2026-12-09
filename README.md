@@ -8,7 +8,7 @@ One dark, fully themeable library for Steam, Riot, Minecraft and everything else
 
 [**Download for Windows**](https://github.com/GalaxyGladiator100/Kabootle/releases/latest)
 
-![Kabootle home screen](docs/home.png)
+![Kabootle home screen](docs/kabootle-home.png)
 
 </div>
 
@@ -43,7 +43,7 @@ Kabootle pulls the games from your launchers into one library, so you can find a
 - Your stats read from the Riot clients on your PC.
 
 ### Minecraft
-![Minecraft page](docs/minecraft.png)
+![Minecraft page](docs/kabootle-minecraft.png)
 
 - Java Edition plays through your **[Modrinth App](https://modrinth.com/app)** profiles, started straight from Kabootle. The Modrinth App handles your Microsoft sign-in.
 - Browse and install **mods, resource packs and shaders** from Modrinth (with required dependencies), check for updates, and turn content on and off.
